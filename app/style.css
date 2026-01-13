@@ -1,0 +1,148 @@
+.box{
+    background-color: black;
+    height: 200px;
+    width: 800px;
+    position: relative;
+    left: 18%;
+    margin: 20px;
+    outline: 15px solid rgb(177, 176, 176);
+    top:20px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    border-radius: 1%;
+
+}
+
+.colon1{
+    background-color: rgb(177, 176, 176);;
+    border-radius: 100%;
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    left: 500px;
+    top: 140px;
+}
+
+.colon1{
+    background-color: rgb(177, 176, 176);;
+    border-radius: 100%;
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    left: 500px;
+    top: 140px;
+}
+
+.colon2{
+    background-color: rgb(177, 176, 176);;
+    border-radius: 100%;
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    left: 500px;
+    top: 210px;
+}
+
+.colon3{
+    background-color: rgb(177, 176, 176);;
+    border-radius: 100%;
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    left: 770px;
+    top: 140px;
+}
+
+.colon4{
+    background-color: rgb(177, 176, 176);
+    border-radius: 100%;
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    left: 770px;
+    top: 210px;
+}
+
+.hour1{
+    position: absolute;
+    color: rgb(177, 176, 176);
+  font-size: 180px;  
+    left: 290px;
+    top: 110px;
+}
+
+.hour2{
+    position: absolute;
+    color: rgb(177, 176, 176);
+  font-size: 180px;  
+    left: 390px;
+    top: 110px;
+}
+
+.min1{
+    position: absolute;
+    color: rgb(177, 176, 176);
+  font-size: 180px;  
+    left: 560px;
+    top: 110px;
+}
+
+.min2{
+    position: absolute;
+    color: rgb(177, 176, 176);
+  font-size: 180px;  
+    left: 660px;
+    top: 110px;
+}
+
+.sec1{
+    position: absolute;
+    color: rgb(177, 176, 176);
+  font-size: 180px;  
+    left: 825px;
+    top: 110px;
+}
+
+.sec2{
+    position: absolute;
+    color: rgb(177, 176, 176);
+  font-size: 180px;  
+    left: 925px;
+    top: 110px;
+}
+
+.digit {
+  position: relative;
+  width: 80px;
+  height: 140px;
+  margin: 10px;
+}
+
+.seg {
+  position: absolute;
+  background: #333;
+  opacity: 0.2;
+}
+
+.seg.on {
+  background: rgb(177,176,176);
+  opacity: 1;
+}
+
+/* horizontal */
+.seg.a { top: 0; left: 15px; width: 50px; height: 8px; }
+.seg.g { top: 65px; left: 15px; width: 50px; height: 8px; }
+.seg.d { bottom: 0; left: 15px; width: 50px; height: 8px; }
+
+/* vertical */
+.seg.f { top: 10px; left: 0; width: 8px; height: 55px; }
+.seg.b { top: 10px; right: 0; width: 8px; height: 55px; }
+.seg.e { bottom: 10px; left: 0; width: 8px; height: 55px; }
+.seg.c { bottom: 10px; right: 0; width: 8px; height: 55px; }
+
+
+.heading{
+    display: flex;
+    justify-content: center;
+}
